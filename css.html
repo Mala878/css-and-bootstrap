@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Properties Showcase</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(120deg, #f0f0f0, #dcdcdc);
+        }
+
+        header {
+            background: linear-gradient(to right, #333, #555);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+        }
+
+        nav ul {
+            list-style-type: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 0;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .box {
+            padding: 20px;
+            border: 2px solid #333;
+            border-radius: 15px;
+            background: white;
+            text-align: center;
+        }
+
+        .text-demo {
+            font-size: 18px;
+            font-style: italic;
+            font-weight: bold;
+            text-decoration: underline overline;
+            text-shadow: 2px 2px 4px gray;
+            line-height: 1.8;
+        }
+
+        .background-demo {
+            background: url('https://picsum.photos/300/200') no-repeat center/cover;
+            height: 200px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+        }
+
+        .animation-demo {
+            width: 100px;
+            height: 100px;
+            background: red;
+            border-radius: 50%;
+            margin: auto;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-50px);
+            }
+        }
+
+        .gradient-demo {
+            height: 200px;
+            border-radius: 10px;
+            background: linear-gradient(90deg, #ff7e5f, #feb47b);
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            font-size: 30px;
+            color: white;
+            font-weight: bold;
+        }
+
+        .gradient-demo h1,
+        .gradient-demo div {
+            padding: 5px 15px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 8px;
+        }
+
+        footer {
+            background: linear-gradient(to right, #333, #111);
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>CSS Properties Showcase</h1>
+        <nav>
+            <ul>
+                <li><a href="#text">Text</a></li>
+                <li><a href="#background">Background</a></li>
+                <li><a href="#animation">Animation</a></li>
+                <li><a href="#gradients">Gradients</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="box" id="text">
+            <h2>Text Properties</h2>
+            <p class="text-demo">This text shows font, size, shadow, style, weight, decoration, spacing & line-height.
+            </p>
+        </section>
+
+        <section class="box" id="background">
+            <h2>Background Properties</h2>
+            <div class="background-demo">Background Image with Cover</div>
+        </section>
+
+        <section class="box" id="animation">
+            <h2>Animation</h2>
+            <div class="animation-demo"></div>
+            <p>Bouncing ball using <code>@keyframes</code></p>
+        </section>
+
+        <section class="box" id="gradients">
+            <h2>Gradients</h2>
+            <div class="gradient-demo">
+                <h1>1</h1>
+                <div>2</div>
+                <h1>3</h1>
+                <div>4</div>
+                <h1>5</h1>
+            </div>
+        </section>
+
+        <section class="box">
+            <h2>Box Model</h2>
+            <p style="margin:10px; padding:15px; border:2px dashed blue; background:#eef;">This shows margin, padding,
+                border & background.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 CSS Demo Website</p>
+    </footer>
+</body>
+
+</html>
